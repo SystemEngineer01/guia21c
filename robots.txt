@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /descargas/
+Disallow: /fuentes_informacion/
